@@ -1,0 +1,18 @@
+X:1
+T:Motif Song
+M:4/4
+L:1/4
+Q:120
+K:C
+V:1 name="melody"
+%%MIDI program 66
+z z z z | [C] [D] [G]2 | [C] [z] [G]2 | [C] [z] [G]/2 [G#]/2 [A] | [A] [G#]/2 [G]/2 [z] [C] | z z z z | z z z z | [C] [z] [G]/2 [G#]/2 [A] | [A] [G#]/2 [G]/2 [z] [C] | [A]2 [G]2 [A]2 [G]2 | [C]4 [C]4 | [G] [z] [d]/2 [d#]/2 [e] | [C] [z] [G]/2 [G#]/2 [A] | [A]2 [G]2 | [CEG]4 | [C]4 |]
+V:2 name="bass"
+%%MIDI program 39
+[C,,]4 | z z z z | z z z z | z z z z | z z z z | z z z z | z z z z | z z z z | [C,,] [z] [C,,] [G,,] | z z z z | [C,,]4 [C,,]4 | [G,,] [z] [G,,] [D,] | [C,,] [z] [C,,] [G,,] | z z z z | [C,,]4 | z z z z |]
+V:3 name="drums"
+%%MIDI channel 10
+z z z z | z z z z | z z z z | z z z z | z z z z | z z z z | z z z z | z z z z | [C,]/2 [G,]/2 [G,]/2 [G,]/2 [D,]/2 [G,]/2 [G,]/2 [G,]/2 | [C,]/2 [G,]/2 [G,]/2 [G,]/2 [D,]/2 [G,]/2 [G,]/2 [G,]/2 [C,]/2 [G,]/2 [G,]/2 [G,]/2 [D,]/2 [G,]/2 [G,]/2 [G,]/2 | [C,]4 [C,]4 | [C,]/2 [G,]/2 [G,]/2 [G,]/2 [D,]/2 [G,]/2 [G,]/2 [G,]/2 | [C,]/2 [G,]/2 [G,]/2 [G,]/2 [D,]/2 [G,]/2 [G,]/2 [G,]/2 | [C,]/2 [G,]/2 [G,]/2 [G,]/2 [D,]/2 [G,]/2 [G,]/2 [G,]/2 | [C,]4 | z z z z |]
+V:4 name="harmony"
+%%MIDI program 56
+[CEG]4 | z z z z | z z z z | z z z z | z z z z | [A] [G#]/2 [G]/2 [z] [C] | [A] [G#]/2 [G]/2 [z] [C] | [A] [G#]/2 [G]/2 [z] [C] | z z z z | z z z z | [E]4 [E]4 | z z z z | z z z z | z z z z | [C,E,G,]4 | z z z z |]

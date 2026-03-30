@@ -1,0 +1,143 @@
+tempo 120
+timesig 4/4
+key C
+
+stack melody tenor_sax
+stack bass synth_bass_2
+stack drums drums
+stack harmony trumpet
+
+let motif1 = [C4 1/4 z 1/4 G4 1/8 G#4 1/8 A4 1/4]
+let motif2 = [C4 1/8]
+let motif3 = [C4 1/8 z 1/8 G4 1/8 A4 1/8 A4 1/8 z 1/8 G4 1/8 B4 1/8]
+let bassPattern = [C2 1/4 z 1/4 C2 1/4 G2 1/4]
+let drumPattern = [kick 1/8 hihat 1/8 hihat 1/8 hihat 1/8 snare 1/8 hihat 1/8 hihat 1/8 hihat 1/8]
+
+measure 1
+    harmony: [C4.maj.0 1/1]
+    bass: [C2 1/1]
+endmeasure
+
+let measureNum = 2
+
+measure measureNum
+    melody: [C4 1/4 D4 1/4 G 1/2]
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: [C4 1/4 z 1/4 G 1/2]
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: motif1
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: motif1 backwards
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    harmony: motif1 backwards
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    harmony: motif1 backwards
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: motif1
+    harmony: motif1 backwards
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: volume forte
+    melody: motif1 backwards
+    bass: volume 40
+    bass: bassPattern
+    drums: volume 80
+    drums: drumPattern
+endmeasure
+
+measureNum = measureNum + 1
+
+for i in 1..2
+    measure measureNum
+        melody: [A4 1/2 G 1/2]
+        drums: drumPattern  
+    endmeasure
+endfor
+
+measureNum = measureNum + 1
+
+for i in 1..2
+    measure measureNum
+        melody: volume mf
+        harmony: volume mf
+        melody: [C4 1/1]
+        harmony: [E4 1/1]
+        bass: [C2 1/1]
+        drums: [kick 1/1]
+    endmeasure
+endfor
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: volume f
+    melody: motif1 up 7
+    bass: bassPattern up 7
+    drums: drumPattern
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: volume forte
+    melody: motif1
+    bass: volume 40
+    bass: bassPattern
+    drums: volume 80
+    drums: drumPattern
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: [A4 1/2 G 1/2]
+    drums: drumPattern  
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: volume mf
+    harmony: volume mf
+    melody: [C4.maj.0 1/1]
+    harmony: [C3.maj.0 1/1]
+    bass: [C2 1/1]
+    drums: [kick 1/1]
+endmeasure
+
+measureNum = measureNum + 1
+
+measure measureNum
+    melody: volume pp
+    melody: [C4 1/1]
+endmeasure
+
+
